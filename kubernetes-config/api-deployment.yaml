@@ -17,7 +17,7 @@ spec:
         ver: v1.0
     spec:
       containers:
-      - name: events-api
-        image: phemnani/events-api:v1.0
+      - image: phemnani/events-api:v1.0
+        name: events-api
         ports:
         - containerPort: 8082
